@@ -1,0 +1,4 @@
+# Packages
+pandas
+sqlalchemy 
+pymysql
